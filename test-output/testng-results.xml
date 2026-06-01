@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-01T11:11:18 IST" name="Default suite" finished-at="2026-06-01T11:11:51 IST" duration-ms="32822">
+    <groups>
+    </groups>
+    <test started-at="2026-06-01T11:11:18 IST" name="Default test" finished-at="2026-06-01T11:11:51 IST" duration-ms="32822">
+      <class name="test.TestWebshop">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.TestWebshop@47af7f3d]" started-at="2026-06-01T11:11:18 IST" name="setup" finished-at="2026-06-01T11:11:37 IST" duration-ms="18592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test2()[pri:0, instance:test.TestWebshop@47af7f3d]" started-at="2026-06-01T11:11:37 IST" name="test2" finished-at="2026-06-01T11:11:39 IST" duration-ms="1965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method signature="test3()[pri:1, instance:test.TestWebshop@47af7f3d]" started-at="2026-06-01T11:11:39 IST" name="test3" finished-at="2026-06-01T11:11:41 IST" duration-ms="2900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+        <test-method signature="test4()[pri:2, instance:test.TestWebshop@47af7f3d]" started-at="2026-06-01T11:11:41 IST" name="test4" finished-at="2026-06-01T11:11:42 IST" duration-ms="767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test4 -->
+        <test-method signature="test5()[pri:3, instance:test.TestWebshop@47af7f3d]" started-at="2026-06-01T11:11:42 IST" name="test5" finished-at="2026-06-01T11:11:49 IST" duration-ms="6452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test5 -->
+        <test-method is-config="true" signature="endReport()[pri:0, instance:test.TestWebshop@47af7f3d]" started-at="2026-06-01T11:11:49 IST" name="endReport" finished-at="2026-06-01T11:11:51 IST" duration-ms="2045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endReport -->
+      </class> <!-- test.TestWebshop -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
